@@ -1,0 +1,5 @@
+# Add this to pubspec.yaml (indent exactly under "flutter:"), then run: flutter pub get
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/products/
