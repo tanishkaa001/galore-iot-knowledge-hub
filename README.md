@@ -1,384 +1,236 @@
-# 
+\*\*Galore IoT Knowledge Hub\*\*
 
-# \# Galore IoT Knowledge Hub
 
-# 
 
-# \## Project Overview
+Galore IoT Knowledge Hub is a Flutter desktop application that works as an interactive product catalogue for Galore's industrial IoT range. It covers BLE beacons, asset tracking tags, personnel safety wearables, environmental sensors and gateways. For every product, the app shows its technical specifications and the real-world industry situations where it is used.
 
-# 
 
-# Galore IoT Knowledge Hub is a Flutter-based responsive application designed to provide a centralized platform for exploring IoT products, product categories and real-world industrial use cases.
 
-# 
+\*\*About the Application\*\*
 
-# The application provides an organized interface for browsing IoT tags, beacons, sensors and gateways, viewing individual product information and understanding their practical applications.
 
-# 
 
-# \## Key Features
+The application helps customers, sales teams and engineers understand what each IoT product does and where it fits. It contains 22 products in 5 categories and 6 industry use cases. All content is built into the app, so it works fully offline without any server or internet connection.
 
-# 
 
-# \- Interactive IoT product dashboard.
 
-# \- Categorized IoT product catalog.
+\*\*Key Features\*\*
 
-# \- Category-based product navigation.
 
-# \- Individual product detail pages.
 
-# \- Real-world IoT use case exploration.
+\- \*\*Dashboard:\*\* a welcome banner, summary counts, a featured product carousel and the product categories.
 
-# \- Dynamic product and category counts.
+\- \*\*Product Catalogue:\*\* all 22 products, with a search box and a filter by category.
 
-# \- Responsive desktop, tablet and mobile layouts.
+\- \*\*Product Details:\*\* overview, key highlights, a typical deployment scenario, typical places of use, a full specifications table, real-world industry applications and related products.
 
-# \- Adaptive sidebar and bottom navigation.
+\- \*\*Use Cases:\*\* 6 industries, each with a photo, the problem, the solution, the expected outcomes and the products used.
 
-# \- Custom application theme and company branding.
+\- \*\*Responsive Design:\*\* the layout adjusts to the window size, from a full desktop sidebar to a phone-style bottom bar.
 
-# \- Dynamic page titles and category information.
 
-# \- Centralized product data and reusable data models.
 
-# 
+\*\*Application Workflow\*\*
 
-# \## Technologies Used
 
-# 
 
-# \- Flutter
+\*\*Step 1: Opening the application\*\*
 
-# \- Dart
 
-# \- Material UI
 
-# \- Flutter Stateful and Stateless Widgets
+The app opens on the Dashboard. On the left is the navigation sidebar with the Galore logo, three menu options (Dashboard, Products and Use Cases) and a summary showing the total number of products and categories. The top bar shows the name of the current page and a short description of it.
 
-# \- MediaQuery for responsive layouts
 
-# \- Local product data and image assets
 
-# \- State management using setState()
+\*\*Step 2: Dashboard\*\*
 
-# 
 
-# \## Application Working Flow
 
-# 
+The Dashboard gives a quick overview of the whole product range.
 
-# \### 1. Application Initialization
+\- The banner at the top introduces Galore's industrial IoT and indoor positioning solutions, with two buttons: Browse products and See use cases.
 
-# 
+\- Below the banner, four summary cards show the number of products, categories, use cases and gateways.
 
-# The application starts from main.dart and initializes CatalogApp using Flutter's runApp() method.
+\- The Featured Products carousel shows every product as a card. Move through it with the left and right arrow buttons, or by dragging with the mouse. Clicking a card opens that product's details.
 
-# 
+\- The Product Categories section shows the 5 categories, each with its number of products. Clicking a category opens the Products page already filtered to that category.
 
-# CatalogApp configures the application title, custom theme and loads the main Shell widget.
 
-# 
 
-# \### 2. Dashboard
+\*\*Step 3: Browsing products\*\*
 
-# 
 
-# The Dashboard is the default landing page of the application.
 
-# 
+The Products page lists the products as cards.
 
-# Users can explore the IoT product range, navigate to available sections, select product categories and open individual product details.
+\- Type in the search box to find products. The search matches the product name, its model code (for example M1P), its tagline and where it is used, so typing "warehouse" shows every product used in warehouses.
 
-# 
+\- Choose a category from the dropdown to see only that category.
 
-# \### 3. Product Catalog
+\- Click Reset to clear the search and the category filter.
 
-# 
+\- The number of matching products is shown next to the filters.
 
-# The Products section provides access to IoT devices, including:
+\- Click View details on any card to open that product.
 
-# 
 
-# \- IoT Tags
 
-# \- BLE Beacons
+\*\*Step 4: Viewing product details\*\*
 
-# \- Sensors
 
-# \- Gateways
 
-# 
+The Product Details page explains one product completely. The top bar changes to show the product's name and its category. The page shows:
 
-# When a category is selected from the Dashboard, the application automatically navigates to the Products page with the selected category.
+\- a header with the product image, its name, tagline and badges
 
-# 
+\- an overview of the product
 
-# Users can open individual products to explore their details.
+\- its key highlights
 
-# 
+\- a typical deployment scenario
 
-# \### 4. Product Details
+\- the places where it is commonly used
 
-# 
+\- a full technical specifications table
 
-# When a product is selected, the application stores the selected Product object and displays the ProductDetail widget.
+\- a numbered list of its real-world industry applications
 
-# 
+\- related products; clicking one opens that product's details
 
-# The application header dynamically updates with the product name and category.
 
-# 
 
-# Users can return to the previous section or open another product through the provided navigation callbacks.
+Click Back to close the details and return to the page you opened the product from (Dashboard, Products or Use Cases).
 
-# 
 
-# \### 5. Use Cases
 
-# 
+\*\*Step 5: Exploring use cases\*\*
 
-# The Use Cases section presents practical applications of IoT products in real-world environments.
 
-# 
 
-# Users can explore relevant products directly from the Use Cases page.
+The Use Cases page shows how the products solve real industry problems. Each use case has:
 
-# 
+\- a photo and the industry name
 
-# \### 6. Responsive Layout
+\- a short title
 
-# 
+\- the expected outcomes, for example "Less time spent searching" or "Faster response to emergencies"
 
-# The application dynamically adapts its navigation and layout according to the available screen width.
+\- The Problem: the challenge the industry faces
 
-# 
+\- The Solution: how the IoT products solve it
 
-# \- Below 700 pixels: Mobile layout with bottom navigation.
+\- Products Used: small product tiles; clicking one opens that product's details directly
 
-# \- 700 to 999 pixels: Compact icon-based sidebar.
 
-# \- 1000 pixels and above: Expanded desktop sidebar.
 
-# 
+\*\*Step 6: Moving between pages\*\*
 
-# This provides a consistent browsing experience across different screen sizes.
 
-# 
 
-# \### 7. Navigation and State Management
+Clicking Dashboard, Products or Use Cases in the sidebar opens that page. Any open product is closed and any category filter is cleared, so every page starts fresh.
 
-# 
 
-# The Shell widget manages the application navigation using three primary state variables:
 
-# 
+\*\*Product Categories\*\*
 
-# \- \_i: Stores the selected navigation section.
 
-# \- \_open: Stores the currently selected product.
 
-# \- \_cat: Stores the selected product category.
+\- \*\*Asset Tags and Beacons:\*\* M1 Coin Beacon, M1P LED Tag, M2, M3, M3 mini, M4 Lite, M4P and M4PB, M5 High-Temp and L02.
 
-# 
+\- \*\*Personnel and Safety:\*\* B1 Panic Button, B2 Smart Badge and W3 Pro SmartGuard Wristband.
 
-# The setState() method updates the interface whenever a user changes sections, selects a category or opens a product.
+\- \*\*Navigation and Location:\*\* H2 Indoor Navigation Beacon, H2A Location Beacon and L03 Navigation Anchor.
 
-# 
+\- \*\*Sensors:\*\* H4 and H4 Pro Temperature and Humidity, PIR Presence, TOF Sensor and S05T Temperature Logger.
 
-# \## Application Flow Diagram
+\- \*\*Gateways:\*\* MKGW1-BW Pro Indoor Gateway, MKGW3 Indoor PoE Gateway and MKGW4 Outdoor Cellular Gateway.
 
-# 
 
-# ```mermaid
 
-# flowchart TD
+\*\*Industry Use Cases\*\*
 
-# &#x20;   A\[Launch Application] --> B\[Initialize CatalogApp]
 
-# &#x20;   B --> C\[Load Main Shell]
 
-# &#x20;   C --> D\[Dashboard]
+\- \*\*Warehouse and Logistics:\*\* find any pallet, tool or cart in seconds.
 
-# &#x20;   D --> E\[Product Catalog]
+\- \*\*Hospitals and Care Homes:\*\* keep patients, staff and equipment visible.
 
-# &#x20;   D --> F\[Select Product Category]
+\- \*\*Cold Chain and Pharma:\*\* prove the temperature stayed in range.
 
-# &#x20;   D --> G\[Use Cases]
+\- \*\*Smart Buildings and Offices:\*\* use space based on real occupancy.
 
-# &#x20;   D --> H\[Product Details]
+\- \*\*Malls, Airports and Expos:\*\* guide visitors indoors, where GPS does not work.
 
-# &#x20;   F --> E
+\- \*\*Factories and Heavy Industry:\*\* track assets in harsh, hot or wet places.
 
-# &#x20;   E --> H
 
-# &#x20;   G --> H
 
-# &#x20;   H --> I\[Return to Previous Section]
+\*\*Responsive Layout\*\*
 
-# ```
 
-# 
 
-# \## Project Structure
+\- \*\*Wide windows (1000 pixels and above):\*\* full sidebar with the logo, menu names and product summary.
 
-# 
+\- \*\*Medium windows (700 to 1000 pixels):\*\* compact sidebar with icons only; hover over an icon to see its name.
 
-# ```text
+\- \*\*Narrow windows (below 700 pixels):\*\* the sidebar is replaced by a bottom navigation bar, like a mobile app.
 
-# iot\_catalog/
 
-# ├── lib/
 
-# │   ├── main.dart
+\*\*Technology Used\*\*
 
-# │   ├── home\_page.dart
 
-# │   ├── products\_page.dart
 
-# │   ├── detail\_page.dart
+\- \*\*Framework:\*\* Flutter with Material 3 design
 
-# │   ├── usecases\_page.dart
+\- \*\*Language:\*\* Dart
 
-# │   ├── products\_data.dart
+\- \*\*Platform:\*\* Windows desktop
 
-# │   ├── models.dart
+\- \*\*Data:\*\* stored inside the application, with no backend or internet needed
 
-# │   ├── responsive.dart
 
-# │   └── theme.dart
 
-# ├── assets/
+\*\*Project Structure\*\*
 
-# │   └── products/
 
-# ├── test/
 
-# ├── windows/
+\- \*\*main.dart:\*\* starts the app and builds the main layout with the sidebar, top bar and page switching.
 
-# ├── pubspec.yaml
+\- \*\*home\_page.dart:\*\* the Dashboard, with the banner, summary cards, product carousel and categories.
 
-# └── README.md
+\- \*\*products\_page.dart:\*\* the product catalogue, with search and category filter.
 
-# ```
+\- \*\*detail\_page.dart:\*\* the full details page for a single product.
 
-# 
+\- \*\*usecases\_page.dart:\*\* the industry use cases and their content.
 
-# \## Module Description
+\- \*\*models.dart:\*\* defines the Product and Category data structures.
 
-# 
+\- \*\*products\_data.dart:\*\* contains all 22 products.
 
-# | File | Responsibility |
+\- \*\*realworld\_data.dart:\*\* contains the real-world applications for each product.
 
-# |------|----------------|
+\- \*\*widgets.dart:\*\* shared design elements such as cards and product images.
 
-# | main.dart | Application initialization, navigation and state management |
+\- \*\*responsive.dart:\*\* helpers for adjusting the layout to the screen size.
 
-# | home\_page.dart | Dashboard and product category navigation |
+\- \*\*theme.dart:\*\* colours and text styles.
 
-# | products\_page.dart | Product catalog and category-based browsing |
+\- \*\*assets folder:\*\* product images, the Galore logo and use-case photos.
 
-# | detail\_page.dart | Individual product details |
 
-# | usecases\_page.dart | Real-world IoT use case presentation |
 
-# | products\_data.dart | Centralized product and category data |
+\*\*How to Run\*\*
 
-# | models.dart | Product and category data models |
 
-# | responsive.dart | Responsive layout utilities |
 
-# | theme.dart | Application colors, typography and styling |
+1\. Install Flutter and enable Windows desktop support.
 
-# | assets/products/ | Product images and branding assets |
+2\. Open a terminal in the project folder.
 
-# 
+3\. Run \*\*flutter pub get\*\* to download the dependencies.
 
-# \## Prerequisites
-
-# 
-
-# \- Flutter SDK
-
-# \- Dart SDK
-
-# \- Android Studio or Visual Studio Code
-
-# \- Git
-
-# \- Windows desktop development tools for Windows execution
-
-# 
-
-# \## Installation and Execution
-
-# 
-
-# \### Clone the Repository
-
-# 
-
-# ```bash
-
-# git clone https://github.com/tanishkaa001/galore-iot-knowledge-hub.git
-
-# ```
-
-# 
-
-# \### Navigate to the Project Directory
-
-# 
-
-# ```bash
-
-# cd galore-iot-knowledge-hub
-
-# ```
-
-# 
-
-# \### Install Dependencies
-
-# 
-
-# ```bash
-
-# flutter pub get
-
-# ```
-
-# 
-
-# \### Run the Application
-
-# 
-
-# ```bash
-
-# flutter run
-
-# ```
-
-# 
-
-# \### Run on Windows
-
-# 
-
-# ```bash
-
-# flutter run -d windows
-
-# ```
-
-# 
-
-# \## Project Objective
-
-# 
-
-# The objective of Galore IoT Knowledge Hub is to simplify IoT product exploration by providing a centralized, structured and user-friendly platform for understanding IoT devices, product categories and their practical applications.
-
-
+4\. Run \*\*flutter run -d windows\*\* to start the application.
 
